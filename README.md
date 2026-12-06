@@ -1,5 +1,10 @@
 # Project-004 : Phonebook Application (Python Flask) deployed on AWS Application Load Balancer with Auto Scaling and Relational Database Service using AWS Cloudformation
 
+## Write access
+
+Search and view pages are public. Create, update and delete submissions require a separate random `PHONEBOOK_WRITE_TOKEN` set in the web process environment. The operator enters it in the password field on each management form. Leaving the variable unset disables writes. Use HTTPS or a protected tunnel before entering the token. For a shared production service, use individual operator identities and audit logs.
+
+
 ## Description
 
 The Phonebook Application aims to create a phonebook application in Python and deployed as a web application with Flask on AWS Application Load Balancer with Auto Scaling Group of Elastic Compute Cloud (EC2) Instances and Relational Database Service (RDS) using AWS Cloudformation Service.
